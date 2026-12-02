@@ -1,0 +1,1076 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋霰_2021理论影像档案_2022欧乐堡原创视频品牌</title>
+<meta name="description" content="秋霰2021理论2022欧乐堡官方网站，专注城市影像与生活记录的高清原创视频平台，深耕创作者内容生态，持续运营值得信赖的视频品牌。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a44'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%23f2b544'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1f2a44;
+  --ink-2:#3c4a6b;
+  --paper:#f5f4ef;
+  --card:#ffffff;
+  --line:#e0ded4;
+  --amber:#f2b544;
+  --amber-deep:#c98a12;
+  --slate:#5f6b86;
+  --green:#3f6f5e;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,42,68,.08);
+  --head-h:104px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800;letter-spacing:.2px;}
+p{margin:0;}
+ul,ol{margin:0;padding:0;list-style:none;}
+section[id],div[id]{scroll-margin-top:calc(var(--head-h) + 18px);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.eyebrow{font-size:12px;letter-spacing:.24em;color:var(--amber-deep);font-weight:700;text-transform:uppercase;}
+.muted{color:var(--slate);}
+.kw{color:var(--ink);font-weight:700;border-bottom:2px solid var(--amber);}
+
+/* ---------- 公告 + 页头 吸顶 ---------- */
+.sticky-shell{
+  position:sticky;top:0;z-index:80;
+  background:rgba(245,244,239,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.notice-bar{
+  background:var(--ink);
+  color:#f6f3e8;
+  font-size:13px;
+  padding:7px 0;
+  overflow:hidden;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:14px;}
+.notice-tag{
+  flex:0 0 auto;background:var(--amber);color:var(--ink);
+  font-weight:800;font-size:11px;letter-spacing:.1em;
+  padding:2px 8px;border-radius:4px;
+}
+.notice-track{display:flex;gap:34px;white-space:nowrap;animation:slide 34s linear infinite;}
+.notice-track span{opacity:.92;}
+.notice-track b{color:var(--amber);font-weight:700;}
+@keyframes slide{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+.site-head{padding:12px 0;}
+.head-row{display:flex;align-items:center;gap:22px;}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto;}
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;background:var(--ink);
+  display:grid;place-items:center;box-shadow:var(--shadow);
+}
+.brand-mark svg{width:20px;height:20px;}
+.brand-text b{display:block;font-size:19px;letter-spacing:.02em;}
+.brand-text small{display:block;font-size:11px;letter-spacing:.2em;color:var(--slate);}
+.main-nav{flex:1 1 auto;display:flex;gap:6px;}
+.main-nav a{
+  padding:8px 13px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--ink-2);
+  transition:.2s;
+}
+.main-nav a:hover{background:#eae8dd;color:var(--ink);}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+.search-box{position:relative;}
+.search-box input{
+  width:186px;padding:9px 34px 9px 14px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:13.5px;color:var(--ink);outline:none;transition:.2s;
+}
+.search-box input:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(242,181,68,.22);width:216px;}
+.search-box .s-ico{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--slate);font-size:13px;pointer-events:none;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  padding:9px 18px;border-radius:999px;font-size:14px;font-weight:700;transition:.2s;
+}
+.btn-primary{background:var(--ink);color:#fdfaf0;}
+.btn-primary:hover{background:var(--amber-deep);color:#fff;transform:translateY(-1px);}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink);}
+.btn-ghost:hover{background:var(--ink);color:#fdfaf0;}
+.btn-amber{background:var(--amber);color:var(--ink);}
+.btn-amber:hover{background:var(--amber-deep);color:#fff;}
+.nav-toggle{display:none;width:40px;height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);margin:3px auto;transition:.2s;}
+
+/* ---------- 首屏 5:5 ---------- */
+.hero{padding:52px 0 26px;}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;}
+.hero-copy h1{
+  font-size:clamp(30px,3.6vw,46px);line-height:1.18;letter-spacing:-.5px;margin:14px 0 16px;
+}
+.hero-copy h1 em{font-style:normal;color:var(--amber-deep);}
+.hero-lead{font-size:15.5px;color:var(--ink-2);max-width:52ch;}
+.hero-desc{
+  margin-top:18px;font-size:14px;color:var(--slate);line-height:1.85;
+  border-left:3px solid var(--amber);padding-left:16px;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+.hero-stats{display:flex;gap:30px;margin-top:30px;flex-wrap:wrap;}
+.hero-stats .st b{font-size:26px;display:block;letter-spacing:-.5px;}
+.hero-stats .st span{font-size:12.5px;color:var(--slate);letter-spacing:.04em;}
+.hero-stats .st + .st{border-left:1px dashed var(--line);padding-left:30px;}
+.hero-visual{position:relative;}
+.hero-visual .frame{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;}
+.hero-visual img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.hero-visual .live{
+  position:absolute;left:18px;top:18px;background:rgba(31,42,68,.86);color:#fff;
+  font-size:11.5px;font-weight:700;letter-spacing:.14em;padding:5px 11px;border-radius:999px;
+  display:flex;align-items:center;gap:6px;
+}
+.hero-visual .live i{width:7px;height:7px;border-radius:50%;background:var(--amber);display:inline-block;}
+.hero-note{
+  position:absolute;right:-14px;bottom:-18px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);font-size:12.5px;color:var(--slate);
+  max-width:230px;
+}
+.hero-note strong{display:block;color:var(--ink);font-size:14px;}
+
+/* ---------- 通用 section ---------- */
+.sec{padding:54px 0;}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:28px;}
+.sec-head h2{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.4px;}
+.sec-head p{color:var(--slate);font-size:14px;max-width:56ch;margin-top:8px;}
+.sec-head .line{flex:1;height:1px;background:var(--line);min-width:40px;}
+
+/* 搜索反馈 */
+.search-feedback{
+  display:none;margin:0 auto 4px;width:min(1180px,92vw);
+}
+.search-feedback.on{display:block;}
+.search-feedback .sf-inner{
+  background:#fff;border:1px solid var(--amber);border-radius:12px;padding:12px 16px;
+  font-size:13.5px;color:var(--ink-2);box-shadow:var(--shadow);
+}
+.search-feedback b{color:var(--amber-deep);}
+
+/* 焦点 + 视频列表 一幅大图 + 文字列表 */
+.focus-wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;}
+.focus-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+}
+.focus-card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.focus-body{padding:20px 22px 24px;}
+.focus-body h3{font-size:20px;margin-bottom:8px;}
+.focus-body p{font-size:13.8px;color:var(--slate);}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}
+.tag{
+  font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--ink-2);
+  background:#efeee6;border-radius:999px;padding:3px 10px;
+}
+.tag.amber{background:rgba(242,181,68,.24);color:var(--amber-deep);}
+.meta-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--slate);margin-top:12px;}
+.act-row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;}
+.act{
+  font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;border:1px solid var(--line);
+  background:#faf9f4;color:var(--ink-2);transition:.18s;display:inline-flex;align-items:center;gap:6px;
+}
+.act:hover{border-color:var(--amber);color:var(--ink);}
+.act.on{background:rgba(242,181,68,.24);border-color:var(--amber);color:var(--amber-deep);}
+.vlist{display:flex;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.vitem{padding:18px 20px;border-bottom:1px solid var(--line);transition:.2s;}
+.vitem:last-child{border-bottom:none;}
+.vitem:hover{background:#faf8f0;}
+.vitem h3{font-size:16.5px;margin-bottom:6px;}
+.vitem p{font-size:13px;color:var(--slate);}
+.vitem .meta-row{margin-top:9px;}
+
+/* ---------- 关键词解析 ---------- */
+.explain{
+  background:var(--ink);color:#eae7dc;border-radius:22px;padding:44px clamp(20px,4vw,56px);
+  box-shadow:var(--shadow);
+}
+.explain .eyebrow{color:var(--amber);}
+.explain h2{font-size:clamp(22px,2.6vw,30px);color:#fff;margin:10px 0 8px;}
+.explain .sub{color:#b9c0d2;font-size:14px;margin-bottom:30px;}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 34px;}
+.explain-block h3{font-size:17px;color:#fff;margin-bottom:8px;display:flex;gap:10px;align-items:baseline;}
+.explain-block h3 i{font-style:normal;color:var(--amber);font-size:13px;font-weight:800;letter-spacing:.1em;}
+.explain-block p{font-size:13.8px;color:#c4cadb;line-height:1.9;}
+.explain-block .kw{color:var(--amber);border-bottom-color:rgba(242,181,68,.45);}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  display:flex;flex-direction:column;gap:12px;transition:.2s;
+}
+.topic-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.topic-card .status{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--green);}
+.topic-card .status.ongoing{color:var(--amber-deep);}
+.topic-card h3{font-size:17.5px;}
+.topic-card > p{font-size:13.4px;color:var(--slate);}
+.topic-list{display:flex;flex-direction:column;gap:8px;margin-top:4px;}
+.topic-list li{font-size:13px;color:var(--ink-2);display:flex;gap:9px;align-items:flex-start;}
+.topic-list li::before{content:"";flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:var(--amber);margin-top:8px;}
+
+/* ---------- 创作者 双列简介 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;
+  display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;transition:.2s;
+}
+.author-card:hover{border-color:var(--amber);}
+.avatar{
+  width:56px;height:56px;border-radius:16px;display:grid;place-items:center;
+  font-weight:800;font-size:20px;color:#fff;letter-spacing:.02em;
+}
+.author-card h3{font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.author-card .role{font-size:11.5px;font-weight:700;color:var(--amber-deep);background:rgba(242,181,68,.2);padding:1px 8px;border-radius:999px;}
+.author-card .nums{font-size:12.5px;color:var(--slate);margin:5px 0 8px;display:flex;gap:14px;flex-wrap:wrap;}
+.author-card p{font-size:13.2px;color:var(--ink-2);}
+.author-card .a-more{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--amber-deep);}
+
+/* ---------- 榜单 + 评价 ---------- */
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start;}
+.rank-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.rank-head{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;}
+.rank-head h3{font-size:16.5px;}
+.rank-head span{font-size:12px;color:var(--slate);}
+.rank-item{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;padding:14px 22px;border-bottom:1px solid var(--line);align-items:center;font-size:13.6px;transition:.18s;}
+.rank-item:last-child{border-bottom:none;}
+.rank-item:hover{background:#faf8f0;}
+.rank-item .no{font-weight:800;color:var(--slate);font-size:14px;}
+.rank-item:nth-child(-n+3) .no{color:var(--amber-deep);}
+.rank-item .r-title{font-weight:600;color:var(--ink);}
+.rank-item .r-sub{font-size:11.5px;color:var(--slate);display:block;}
+.rank-item .r-val{font-size:12px;font-weight:700;color:var(--green);white-space:nowrap;}
+
+.cmt-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+  display:flex;flex-direction:column;gap:9px;transition:.2s;
+}
+.cmt:hover{box-shadow:var(--shadow);}
+.cmt .who{display:flex;align-items:center;gap:10px;}
+.cmt .who .dot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:800;color:#fff;}
+.cmt .who b{font-size:13.5px;}
+.cmt .who small{display:block;font-size:11px;color:var(--slate);}
+.cmt p{font-size:13.2px;color:var(--ink-2);}
+.cmt .starr{font-size:12px;color:var(--amber-deep);letter-spacing:2px;}
+
+/* ---------- 灵感 / 动态 / 合作 ---------- */
+.mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.mini-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;}
+.mini-card h3{font-size:15.5px;margin-bottom:8px;}
+.mini-card p{font-size:13px;color:var(--slate);}
+.mini-card .chip{display:inline-block;font-size:11.5px;font-weight:700;color:var(--amber-deep);background:rgba(242,181,68,.2);padding:2px 9px;border-radius:999px;margin-bottom:8px;}
+
+.timeline{display:flex;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.tl-item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;padding:16px 22px;border-bottom:1px solid var(--line);}
+.tl-item:last-child{border-bottom:none;}
+.tl-item time{font-size:12.5px;font-weight:800;color:var(--amber-deep);}
+.tl-item p{font-size:13.4px;color:var(--ink-2);}
+
+.partner-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center;
+  font-size:13.5px;font-weight:700;color:var(--ink-2);transition:.2s;
+}
+.partner:hover{border-color:var(--amber);color:var(--ink);}
+.partner small{display:block;font-weight:500;font-size:11.5px;color:var(--slate);margin-top:3px;}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;align-items:start;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;transition:.2s;
+}
+details.faq[open]{border-color:var(--amber);box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;font-weight:700;font-size:14.2px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"+";font-size:19px;color:var(--amber-deep);font-weight:800;line-height:1;}
+details.faq[open] summary::after{content:"–";}
+details.faq p{font-size:13.2px;color:var(--slate);margin-top:9px;}
+
+/* ---------- 投稿 CTA ---------- */
+.cta-band{
+  background:linear-gradient(100deg,#1f2a44 0%,#2c3a5c 62%,#46577f 100%);
+  color:#f4f1e6;border-radius:22px;padding:40px clamp(20px,4vw,54px);
+  display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(21px,2.4vw,28px);color:#fff;}
+.cta-band p{font-size:13.8px;color:#c6cdde;margin-top:8px;max-width:56ch;}
+.cta-band .cta-btns{display:flex;gap:12px;flex-wrap:wrap;}
+
+/* ---------- 页脚 ---------- */
+footer{background:#161d2e;color:#a9b2c6;padding:52px 0 26px;margin-top:16px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;}
+.foot-brand b{color:#fff;font-size:17px;display:block;letter-spacing:.02em;}
+.foot-brand .fm{width:40px;height:40px;border-radius:11px;background:var(--amber);display:grid;place-items:center;margin-bottom:14px;}
+.foot-brand .fm svg{width:18px;height:18px;}
+.foot-brand p{font-size:12.8px;line-height:1.85;margin-top:10px;max-width:34ch;}
+footer h4{color:#fff;font-size:13.5px;letter-spacing:.06em;margin-bottom:12px;}
+footer li{font-size:12.8px;margin-bottom:8px;}
+footer li a:hover{color:var(--amber);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#8b94a9;
+}
+
+/* ---------- 回到顶部 / Toast / Modal ---------- */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:var(--amber);display:grid;place-items:center;font-size:18px;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.on{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fdf9ee;font-size:13.5px;font-weight:600;
+  padding:11px 20px;border-radius:999px;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+#toast.on{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,29,46,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:130;padding:20px;
+}
+.modal-mask.on{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:26px 26px 22px;
+  box-shadow:0 24px 60px rgba(0,0,0,.25);max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:18px;margin-bottom:10px;}
+.modal p{font-size:13.5px;color:var(--slate);margin-bottom:12px;}
+.modal label{display:block;font-size:12.5px;font-weight:700;color:var(--ink-2);margin:10px 0 5px;}
+.modal input,.modal textarea{
+  width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:13.5px;outline:none;background:#faf9f4;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber);background:#fff;}
+.modal .m-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;}
+.modal .close-x{float:right;font-size:20px;color:var(--slate);line-height:1;}
+
+/* ---------- 响应式 ---------- */
+@media(max-width:980px){
+  .hero-grid,.focus-wrap,.two-col,.explain-grid{grid-template-columns:minmax(0,1fr);}
+  .topic-grid,.mini-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .partner-row{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero-note{right:10px;bottom:-14px;}
+}
+@media(max-width:760px){
+  :root{--head-h:96px;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:12px 4vw 18px;gap:2px;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:11px 12px;border-radius:10px;}
+  .head-row{position:relative;flex-wrap:wrap;}
+  .nav-toggle{display:block;order:3;}
+  .head-tools{order:2;margin-left:auto;}
+  .search-box input{width:132px;}
+  .search-box input:focus{width:150px;}
+  .head-tools .btn-primary{display:none;}
+  .sec{padding:40px 0;}
+  .topic-grid,.author-grid,.cmt-list,.mini-grid,.faq-grid{grid-template-columns:minmax(0,1fr);}
+  .hero-stats .st + .st{padding-left:20px;}
+  .hero-stats{gap:20px;}
+  .cta-band{padding:30px 22px;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 一同吸顶 -->
+<div class="sticky-shell" id="top">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <div class="notice-track">
+        <span>秋霰<b>2021理论</b>影像档案·第 4 季上线，新增 12 支高清正片</span>
+        <span>2022欧乐堡城市漫游企划开启<b>报名</b>，投稿入口已开放</span>
+        <span>创作者扶持计划第二期名单公示，共 28 位原创作者入选</span>
+        <span>秋霰<b>2021理论</b>影像档案·第 4 季上线，新增 12 支高清正片</span>
+        <span>2022欧乐堡城市漫游企划开启<b>报名</b>，投稿入口已开放</span>
+        <span>创作者扶持计划第二期名单公示，共 28 位原创作者入选</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top" aria-label="秋霰影像官方网站首页">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#f2b544"/></svg>
+        </span>
+        <span class="brand-text">
+          <b>秋霰影像</b>
+          <small>QIUXIAN VIDEO</small>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#focus">焦点内容</a>
+        <a href="#explain">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#rank">榜单口碑</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索视频 / 创作者" aria-label="站内搜索">
+          <span class="s-ico">⌕</span>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="search-feedback" id="searchFeedback" role="status" aria-live="polite">
+  <div class="sf-inner" id="sfInner"></div>
+</div>
+
+<main>
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">官方网站 · 原创视频品牌</p>
+        <h1 id="heroTitle">秋霰2021理论2022欧乐堡</h1>
+        <p class="hero-lead">以影像记录城市温度，用理论梳理创作脉络。秋霰影像是一家专注原创视频内容的企业级品牌平台，深耕城市漫游与生活记录垂直领域。</p>
+        <p class="hero-desc">作为持续运营的视频品牌，我们为创作者与企业搭建高品质内容生态，坚持正版、高清、专业的出品标准，让每一帧真实画面都值得被看见。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#focus">观看精选内容</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          <button class="btn btn-amber" id="openSubmitHero" type="button">投稿入口</button>
+        </div>
+        <div class="hero-stats">
+          <div class="st"><b>1,860+</b><span>原创视频作品</span></div>
+          <div class="st"><b>92.4%</b><span>用户好评口碑</span></div>
+          <div class="st"><b>37 位</b><span>签约创作者</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 640'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%233c4a6b'/%3E%3Cstop offset='0.55' stop-color='%237c86a3'/%3E%3Cstop offset='1' stop-color='%23e8d9b6'/%3E%3C/linearGradient%3E%3ClinearGradient id='sea' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23222c45'/%3E%3Cstop offset='1' stop-color='%23465278'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='640' fill='url(%23sky)'/%3E%3Ccircle cx='612' cy='168' r='58' fill='%23f2b544' opacity='0.92'/%3E%3Cpath d='M0 402 L168 318 L300 372 L468 286 L640 356 L800 300 L800 640 L0 640 Z' fill='url(%23sea)'/%3E%3Cpath d='M0 470 L140 424 L292 468 L430 410 L600 462 L800 416 L800 640 L0 640 Z' fill='%23182034' opacity='0.85'/%3E%3Cg fill='%23f2b544' opacity='0.5'%3E%3Crect x='96' y='512' width='4' height='38'/%3E%3Crect x='210' y='528' width='4' height='30'/%3E%3Crect x='356' y='500' width='4' height='44'/%3E%3Crect x='520' y='520' width='4' height='34'/%3E%3Crect x='664' y='506' width='4' height='42'/%3E%3C/g%3E%3Cg stroke='%23f6f0e0' stroke-width='2' opacity='0.5' fill='none'%3E%3Cpath d='M40 120 q26 -18 52 0'/%3E%3Cpath d='M300 78 q22 -15 44 0'/%3E%3C/g%3E%3Crect x='54' y='54' width='120' height='30' rx='6' fill='%23f2b544' opacity='0.9'/%3E%3Ctext x='70' y='75' font-family='sans-serif' font-size='15' font-weight='bold' fill='%231f2a44'%3E档案·04%3C/text%3E%3C/svg%3E" width="800" height="640" alt="秋霰影像黄昏城市与水域主视觉，橙黄落日与深蓝江面相接">
+        </div>
+        <span class="live"><i></i>2021理论档案 持续更新</span>
+        <div class="hero-note">
+          <strong>本期指定取景地</strong>
+          2022欧乐堡 · 城市漫游第 4 集正在拍摄中
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 + 视频列表 -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">焦点内容</p>
+          <h2>本周必看的秋霰原创影像</h2>
+          <p>从城市街区到水岸黄昏，秋霰2021理论的影像档案持续更新，2022欧乐堡系列以高清正版视角记录真实生活现场。</p>
+        </div>
+        <span class="line"></span>
+      </div>
+
+      <div class="focus-wrap">
+        <article class="focus-card">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f3c96b'/%3E%3Cstop offset='1' stop-color='%23c96f2f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23g1)'/%3E%3Cg fill='%231f2a44'%3E%3Crect x='60' y='250' width='120' height='250'/%3E%3Crect x='196' y='190' width='96' height='310'/%3E%3Crect x='308' y='286' width='140' height='214'/%3E%3Crect x='464' y='150' width='110' height='350'/%3E%3Crect x='590' y='238' width='150' height='262'/%3E%3C/g%3E%3Cg fill='%23f8e9c2' opacity='0.85'%3E%3Crect x='212' y='216' width='16' height='20'/%3E%3Crect x='244' y='216' width='16' height='20'/%3E%3Crect x='212' y='258' width='16' height='20'/%3E%3Crect x='480' y='180' width='18' height='22'/%3E%3Crect x='514' y='180' width='18' height='22'/%3E%3Crect x='480' y='226' width='18' height='22'/%3E%3Crect x='620' y='270' width='20' height='24'/%3E%3Crect x='660' y='270' width='20' height='24'/%3E%3C/g%3E%3Ccircle cx='700' cy='90' r='42' fill='%23fff4d6' opacity='0.9'/%3E%3Cpath d='M0 430 h800 v70 H0z' fill='%23232d47' opacity='0.3'/%3E%3C/svg%3E" width="800" height="500" alt="秋霰2021理论档案中暖橙色城市街区建筑群画面">
+          <div class="focus-body">
+            <div class="tag-row">
+              <span class="tag amber">重点推荐</span>
+              <span class="tag">城市探索</span>
+              <span class="tag">在地文化</span>
+            </div>
+            <h3>秋霰2021理论 · 城市街区里的光影档案第一集</h3>
+            <p>摄制组用 11 天走完老城三条主街，记录清晨六点的早点铺、午后四点的骑楼光影与夜幕降临时亮起的第一盏灯。这是一份属于城市的时间档案，也是秋霰2021理论系列的起点。</p>
+            <div class="meta-row">
+              <span>导演：林砚舟</span><span>时长 24:16</span><span>高清 4K</span>
+            </div>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ <span class="n">2,148</span> 点赞</button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">⧉ 复制链接</button>
+              <button class="act" data-share type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="vitem">
+            <h3>2022欧乐堡水岸黄昏的一次长镜头</h3>
+            <p>6 分 40 秒单镜头跟拍，从码头栈桥走到旧水闸，记录天色由金转蓝的完整过程。</p>
+            <div class="tag-row"><span class="tag">治愈影像</span><span class="tag">户外</span></div>
+            <div class="meta-row"><span>作者：苏迟</span><span>▶ 18.2万</span><span>♥ 6,302</span></div>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ <span class="n">6,302</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">⧉ 复制</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <h3>拍摄手记：我们如何用自然光拍出胶片感</h3>
+            <p>从测光、白平衡到后期调色，秋霰摄影组拆解 2021理论系列的影像方法论。</p>
+            <div class="tag-row"><span class="tag">教程干货</span><span class="tag">创作幕后</span></div>
+            <div class="meta-row"><span>作者：程野</span><span>▶ 12.8万</span><span>♥ 4,517</span></div>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ <span class="n">4,517</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">⧉ 复制</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <h3>访谈：欧乐堡老街的十年守店人</h3>
+            <p>一家开了十年的小书店，一位坚持手写书单的店主，一段关于陪伴与坚持的对话。</p>
+            <div class="tag-row"><span class="tag">人物访谈</span><span class="tag">生活方式</span></div>
+            <div class="meta-row"><span>作者：何见山</span><span>▶ 9.6万</span><span>♥ 3,884</span></div>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ <span class="n">3,884</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">⧉ 复制</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <h3>2022欧乐堡夜骑路线实测与拍摄攻略</h3>
+            <p>全程 18 公里的夜骑路径实测，附机位地图与稳定器参数建议，适合新手直接上手。</p>
+            <div class="tag-row"><span class="tag">实用技巧</span><span class="tag">健康运动</span></div>
+            <div class="meta-row"><span>作者：罗一苇</span><span>▶ 15.4万</span><span>♥ 5,240</span></div>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ <span class="n">5,240</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">⧉ 复制</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <h3>秋霰理论课堂：影像叙事的三个基本结构</h3>
+            <p>从时间线、人物线到空间线，讲清楚一支 20 分钟短纪录片该如何搭建叙事骨架。</p>
+            <div class="tag-row"><span class="tag">知识科普</span><span class="tag">经验分享</span></div>
+            <div class="meta-row"><span>作者：林砚舟</span><span>▶ 21.1万</span><span>♥ 7,015</span></div>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ <span class="n">7,015</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">⧉ 复制</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 关键词深度解析 -->
+  <section class="sec" id="explain">
+    <div class="wrap">
+      <div class="explain">
+        <p class="eyebrow">品牌深度解析</p>
+        <h2>为什么是「秋霰2021理论2022欧乐堡」</h2>
+        <p class="sub">这三个词共同构成了秋霰影像的品牌坐标：一个起点、一套方法、一片持续生长的取景地。</p>
+        <div class="explain-grid">
+          <div class="explain-block">
+            <h3><i>01</i>秋霰：一个季节感的名字</h3>
+            <p>「秋霰」最初只是摄制组在一次深秋外拍时写下的临时文件名。那天清晨，气温骤降，天边落下一层细小而短暂的冰粒，镜头里却因此出现了极为少见的散射光线。团队决定把这份偶然保留下来，作为品牌的名称。秋霰影像的官方网站从创立第一天起，就把「真实、温暖、力量」写进了内容原则：不刻意营造，不虚构情绪，只记录那些在真实光线里发生过的瞬间。作为一个企业级原创视频品牌，我们始终相信，能被长久记住的画面，往往来自最朴素的观察。</p>
+          </div>
+          <div class="explain-block">
+            <h3><i>02</i>2021理论：把经验变成方法</h3>
+            <p>「2021理论」并不是一份抽象的报告，而是秋霰在 2021 年完成的一整套影像方法论的内部代号。那年团队连续拍摄了 94 支短片，从中总结出取景、收音、剪辑、调色四个环节的 27 条经验规则，后来被整理成创作者社区里流传很广的《秋霰2021理论影像手册》。它的核心观点很简单：画面要服务于叙述，技术要服务于真实。如今这套理论已经迭代到第四版，成为平台内容品质把控的重要依据，也帮助大量新加入的原创作者缩短了从模仿到独立创作的成长周期。</p>
+          </div>
+          <div class="explain-block">
+            <h3><i>03</i>2022欧乐堡：一处真实的取景地</h3>
+            <p>「2022欧乐堡」指的是秋霰在 2022 年启动的城市漫游计划中的核心取景区域。这里有水岸、旧街区、废弃码头和一条仍在使用的窄轨铁路，地形层次丰富，光线条件多变，非常适合做长时间的自然记录。团队在这里完成了 30 余支作品的拍摄，也把这里变成了开放给全平台创作者的线下创作基地。每年秋季，我们会组织创作者驻地计划，提供设备、场务与剪辑支持，让更多人能够在这片真实的场域里完成自己的第一个完整作品。</p>
+          </div>
+          <div class="explain-block">
+            <h3><i>04</i>三者合一：品牌的内容生态</h3>
+            <p>把三个词放在一起看，秋霰2021理论2022欧乐堡其实是一条完整的内容链路：以季节感建立情感入口，以理论沉淀专业能力，以真实场地保证内容的持续供给。这条链路支撑起我们「官方网站、原创、正版、高清、专业」的内容标准，也让平台在垂直领域内形成了较为稳定的口碑。截至目前，平台累计上线正片 1,860 余支，社区投稿超过 24,000 条，签约及合作创作者 37 位。我们希望用持续运营的耐心，把这些影像做成一份可被检索、可被回看的城市档案，也希望更多创作者在这里找到属于自己的表达方式与成长伙伴。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题/企划 -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">专题企划</p>
+          <h2>正在进行的秋霰影像企划</h2>
+          <p>三个长期专题同步更新，围绕秋霰2021理论与2022欧乐堡展开真实记录。</p>
+        </div>
+        <span class="line"></span>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <span class="status ongoing">持续更新中</span>
+          <h3>城市漫游 · 2022欧乐堡档案</h3>
+          <p>以水岸与旧街区为轴，每月上线一支 20 分钟以上的记录正片，保留行走与观察的完整节奏。</p>
+          <ul class="topic-list">
+            <li>水岸黄昏长镜头：一次不加剪辑的日落记录</li>
+            <li>老街十平方米：三家小店的空间故事</li>
+            <li>夜骑路线实测：18 公里的城市边缘</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status">已完结</span>
+          <h3>秋霰理论课堂 · 第一季</h3>
+          <p>把 2021理论拆成 12 节可操作的影像课，从拍摄计划到成片交付，全程配套练习素材。</p>
+          <ul class="topic-list">
+            <li>第一课：如何用自然光建立画面情绪</li>
+            <li>第五课：纪录片收音的三个现场技巧</li>
+            <li>第十二课：从素材堆到成片的结构重排</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status ongoing">开放投稿中</span>
+          <h3>社区共创 · 我的十分钟城市</h3>
+          <p>面向全平台创作者征集十分钟以内的城市记录短片，入选作品将获得官方推荐位与制作支持。</p>
+          <ul class="topic-list">
+            <li>报名通道：投稿入口提交作品链接与脚本</li>
+            <li>评审维度：真实性、完成度、叙事完整度</li>
+            <li>入选权益：高清下载素材包与创作交流会名额</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者 双列简介 -->
+  <section class="sec" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">创作者矩阵</p>
+          <h2>支撑起内容生态的人</h2>
+          <p>他们是秋霰影像的签约与长期合作创作者，也是这套内容生态最真实的部分。</p>
+        </div>
+        <span class="line"></span>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar" style="background:#1f2a44">林</div>
+          <div>
+            <h3>林砚舟 <span class="role">签约导演</span></h3>
+            <div class="nums"><span>作品 86</span><span>粉丝 12.4万</span></div>
+            <p>秋霰影像创始成员之一，主要负责城市记录与人物访谈类作品。擅长用长镜头保存现场的时间感，作品强调观察而非干预，是2021理论影像方法论的主要整理者。</p>
+            <a class="a-more" href="#focus">查看作品 →</a>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar" style="background:#c98a12">苏</div>
+          <div>
+            <h3>苏迟 <span class="role">摄影指导</span></h3>
+            <div class="nums"><span>作品 64</span><span>粉丝 9.7万</span></div>
+            <p>专注自然光与水岸题材，是2022欧乐堡系列的主要摄影。偏好清晨与黄昏两个时段拍摄，画面克制安静，擅长在有限设备条件下完成高质量的高清素材采集。</p>
+            <a class="a-more" href="#focus">查看作品 →</a>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar" style="background:#3f6f5e">程</div>
+          <div>
+            <h3>程野 <span class="role">后期与教学</span></h3>
+            <div class="nums"><span>作品 52</span><span>粉丝 8.1万</span></div>
+            <p>负责调色与技术教程方向，把复杂的影像处理流程拆解成普通创作者也能上手的步骤。她坚持教程必须可复现，每支视频都附完整参数与工程说明。</p>
+            <a class="a-more" href="#focus">查看作品 →</a>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar" style="background:#5f6b86">何</div>
+          <div>
+            <h3>何见山 <span class="role">访谈作者</span></h3>
+            <div class="nums"><span>作品 41</span><span>粉丝 6.9万</span></div>
+            <p>擅长人物访谈与在地文化记录，提问温和但有韧性。过去两年完成了 30 余位普通人的深度访谈，记录下大量关于坚守、陪伴与微小改变的现场细节。</p>
+            <a class="a-more" href="#focus">查看作品 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 榜单 + 用户评价 -->
+  <section class="sec" id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">数据与口碑</p>
+          <h2>热度榜单与真实用户评价</h2>
+          <p>榜单每周更新，评价来自平台真实观看用户，帮助更多人快速找到值得信赖的精品内容。</p>
+        </div>
+        <span class="line"></span>
+      </div>
+      <div class="two-col">
+        <div class="rank-panel">
+          <div class="rank-head">
+            <h3>本周热度榜</h3>
+            <span>更新于 11 月 30 日</span>
+          </div>
+          <div class="rank-item"><span class="no">01</span><div><span class="r-title">秋霰理论课堂：影像叙事的三个基本结构</span><span class="r-sub">林砚舟 · 知识科普</span></div><span class="r-val">21.1万</span></div>
+          <div class="rank-item"><span class="no">02</span><div><span class="r-title">2022欧乐堡水岸黄昏的一次长镜头</span><span class="r-sub">苏迟 · 治愈影像</span></div><span class="r-val">18.2万</span></div>
+          <div class="rank-item"><span class="no">03</span><div><span class="r-title">2022欧乐堡夜骑路线实测与拍摄攻略</span><span class="r-sub">罗一苇 · 实用技巧</span></div><span class="r-val">15.4万</span></div>
+          <div class="rank-item"><span class="no">04</span><div><span class="r-title">拍摄手记：如何用自然光拍出胶片感</span><span class="r-sub">程野 · 教程干货</span></div><span class="r-val">12.8万</span></div>
+          <div class="rank-item"><span class="no">05</span><div><span class="r-title">访谈：欧乐堡老街的十年守店人</span><span class="r-sub">何见山 · 人物访谈</span></div><span class="r-val">9.6万</span></div>
+          <div class="rank-item"><span class="no">06</span><div><span class="r-title">秋霰2021理论 · 城市街区里的光影档案第一集</span><span class="r-sub">林砚舟 · 城市探索</span></div><span class="r-val">8.9万</span></div>
+        </div>
+
+        <div class="cmt-list">
+          <div class="cmt">
+            <div class="who"><span class="dot" style="background:#c98a12">阿</span><div><b>阿望</b><small>普通用户 · 观看 2 年</small></div></div>
+            <div class="starr">★★★★★</div>
+            <p>最打动我的是那种不加修饰的真实感。水岸黄昏那一支看了三遍，镜头一直没动，但我完全没有快进的想法。</p>
+          </div>
+          <div class="cmt">
+            <div class="who"><span class="dot" style="background:#1f2a44">陈</span><div><b>陈叁</b><small>摄影爱好者</small></div></div>
+            <div class="starr">★★★★★</div>
+            <p>2021理论的那套教程帮了大忙，参数给得实在，按着做第一次就出了能用的素材，比很多付费课靠谱。</p>
+          </div>
+          <div class="cmt">
+            <div class="who"><span class="dot" style="background:#3f6f5e">小</span><div><b>小满</b><small>在校学生</small></div></div>
+            <div class="starr">★★★★☆</div>
+            <p>投稿流程挺清楚的，反馈也比想象中快。唯一希望的是能增加一些器材租借的入口，新手设备确实受限。</p>
+          </div>
+          <div class="cmt">
+            <div class="who"><span class="dot" style="background:#5f6b86">老</span><div><b>老周</b><small>在地居民</small></div></div>
+            <div class="starr">★★★★★</div>
+            <p>作为欧乐堡片区住了二十年的人，看到有人认真记录这里，是很复杂的心情。谢谢你们把这些琐碎的日常拍下来。</p>
+          </div>
+          <div class="cmt">
+            <div class="who"><span class="dot" style="background:#7c86a3">V</span><div><b>Vina</b><small>内容从业者</small></div></div>
+            <div class="starr">★★★★☆</div>
+            <p>整体完成度在同类平台里算高的，更新节奏稳定。如果能再多一些幕后花絮的内容，会更有社区感。</p>
+          </div>
+          <div class="cmt">
+            <div class="who"><span class="dot" style="background:#c96f2f">木</span><div><b>木子</b><small>户外爱好者</small></div></div>
+            <div class="starr">★★★★★</div>
+            <p>夜骑那期照着走了一遍，机位标注确实准确，晚上九点的旧水闸拍出来效果很好，推荐给一起骑车的朋友了。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 灵感 + 品牌动态 -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">创作灵感与企业动态</p>
+          <h2>从灵感到成片，平台持续陪伴成长</h2>
+          <p>我们为创作者提供脚本思路与选题建议，也同步公开品牌的官方发布信息。</p>
+        </div>
+        <span class="line"></span>
+      </div>
+      <div class="mini-grid">
+        <div class="mini-card">
+          <span class="chip">脚本灵感</span>
+          <h3>用一个固定机位拍完一天</h3>
+          <p>选一处人来人往的接口，架好机器，连续记录 12 小时，再压缩成 5 分钟。这是最适合新手的叙事练习，也是秋霰2021理论里最常被推荐的第一课。</p>
+        </div>
+        <div class="mini-card">
+          <span class="chip">标题建议</span>
+          <h3>把地名与时间写进标题</h3>
+          <p>例如「2022欧乐堡 · 黄昏六点二十三分」，具体的时间与地点能显著提升点击与完播效果，也让作品天然具备档案属性。</p>
+        </div>
+        <div class="mini-card">
+          <span class="chip">剪辑思路</span>
+          <h3>先定节奏，再动剪刀</h3>
+          <p>把素材按情绪强弱分成三组，先搭出整体起伏，再处理细节转场。剪辑不是把镜头拼起来，而是让观众的情绪有地方落脚。</p>
+        </div>
+      </div>
+
+      <div class="timeline" style="margin-top:24px">
+        <div class="tl-item"><time>11 月 28 日</time><p>秋霰2021理论影像手册第四版发布，新增收音与调色两章，可在创作者中心下载 PDF 版本。</p></div>
+        <div class="tl-item"><time>11 月 24 日</time><p>2022欧乐堡城市漫游企划第三支正片上线，同步开启社区共创单元的作品征集。</p></div>
+        <div class="tl-item"><time>11 月 18 日</time><p>创作者扶持计划第二期完成评审，共 28 位原创作者入选，获得制作支持与官方推荐资源。</p></div>
+        <div class="tl-item"><time>11 月 09 日</time><p>平台完成一次正版素材库扩容，新增 400 余条可商用高清空镜，面向签约创作者开放。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作品牌 -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">合作与伙伴</p>
+          <h2>一起把真实内容做得更好</h2>
+          <p>感谢这些机构与品牌在设备、场地和发行上的长期支持。</p>
+        </div>
+        <span class="line"></span>
+      </div>
+      <div class="partner-row">
+        <div class="partner">河岸影像器材<small>设备支持</small></div>
+        <div class="partner">欧乐堡街区办<small>场地协作</small></div>
+        <div class="partner">秋声录音棚<small>声音制作</small></div>
+        <div class="partner">南岸放映室<small>线下展映</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">帮助中心</p>
+          <h2>关于平台与内容的常见问题</h2>
+          <p>如果你还有疑问，欢迎通过页脚的投稿入口与我们联系。</p>
+        </div>
+        <span class="line"></span>
+      </div>
+      <div class="faq-grid">
+        <details class="faq"><summary>秋霰影像是一个什么样的平台？</summary><p>秋霰影像是一家专注原创视频内容的企业级品牌平台，官方网站提供高清正版视频的观看、检索与创作者作品展示，内容以城市记录、人物访谈与影像教学为主。</p></details>
+        <details class="faq"><summary>「2021理论」具体指什么？</summary><p>它指平台在 2021 年整理出的影像方法论体系，涵盖取景、收音、剪辑与调色四个环节，目前已迭代至第四版，创作者中心可查看公开摘要。</p></details>
+        <details class="faq"><summary>2022欧乐堡系列还会继续更新吗？</summary><p>会。该系列属于长期企划，按月度更新正片，同时定期开放社区共创单元的投稿，具体排期会在公告条与品牌动态中同步。</p></details>
+        <details class="faq"><summary>如何向平台投稿自己的作品？</summary><p>点击页面中的投稿入口按钮，填写作品链接、脚本简介与联系方式即可。我们会在 7 个工作日内给出初审反馈，入选作品将获得推荐位与制作支持。</p></details>
+        <details class="faq"><summary>平台内容可以转载或商用吗？</summary><p>平台所有正片均受版权保护，转载需获得官方书面授权。签约创作者可在授权范围内使用官方素材库中的高清空镜，商用需另行申请。</p></details>
+        <details class="faq"><summary>创作者扶持计划如何报名？</summary><p>扶持计划每年开放两期，报名入口会在公告条与品牌动态中公布，评审主要参考作品的真实性、完成度与持续创作意愿。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的城市影像，交给秋霰影像</h2>
+          <p>无论是一支已经完成的短片，还是一份刚写好的脚本，我们都欢迎。官方网站的投稿通道全年开放，优秀作品将获得官方推荐与企业级制作支持。</p>
+        </div>
+        <div class="cta-btns">
+          <button class="btn btn-amber" id="openSubmit" type="button">立即投稿</button>
+          <button class="btn btn-ghost" style="color:#f4f1e6;border-color:#f4f1e6" id="openShare" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="fm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#1f2a44"/></svg></div>
+        <b>秋霰影像 · 官方网站</b>
+        <p>专注原创视频内容的企业级平台，深耕城市记录与影像教育垂直领域，持续运营值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#rank">热度榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#explain">品牌深度解析</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#topics">创作扶持计划</a></li>
+          <li><a href="#top">企业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：brand@qiuxian.video</li>
+          <li>投稿咨询：create@qiuxian.video</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 秋霰影像 版权所有 · 本站为原创视频品牌官方站点，内容持续更新中</span>
+      <span>备案号：演示备案 000000 号 · 正版高清内容 · 用户至上</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <span class="close-x" data-close="submitMask" role="button" tabindex="0" aria-label="关闭">×</span>
+    <h3 id="submitTitle">作品投稿入口</h3>
+    <p>填写以下信息，我们将在 7 个工作日内给出初审反馈。请确保作品为原创且无版权争议。</p>
+    <label for="subName">你的昵称</label>
+    <input id="subName" type="text" placeholder="例如：苏迟">
+    <label for="subLink">作品链接</label>
+    <input id="subLink" type="text" placeholder="视频或网盘链接">
+    <label for="subDesc">作品简介</label>
+    <textarea id="subDesc" rows="3" placeholder="简单描述取景地、时长与创作思路"></textarea>
+    <div class="m-actions">
+      <button class="btn btn-ghost" data-close="submitMask" type="button">取消</button>
+      <button class="btn btn-primary" id="submitOk" type="button">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareMask" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <span class="close-x" data-close="shareMask" role="button" tabindex="0" aria-label="关闭">×</span>
+    <h3 id="shareTitle">分享秋霰影像</h3>
+    <p>把这页内容转发给同样喜欢真实影像的朋友。</p>
+    <div class="act-row" style="margin-top:6px">
+      <button class="act" data-copy type="button">⧉ 复制本页链接</button>
+      <button class="act" data-share type="button">↗ 微信 / 微博</button>
+    </div>
+    <div class="m-actions">
+      <button class="btn btn-ghost" data-close="shareMask" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2000);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var sf = document.getElementById('searchFeedback');
+  var sfInner = document.getElementById('sfInner');
+  var pool = [
+    '秋霰2021理论 · 城市街区里的光影档案第一集',
+    '2022欧乐堡水岸黄昏的一次长镜头',
+    '拍摄手记：我们如何用自然光拍出胶片感',
+    '访谈：欧乐堡老街的十年守店人',
+    '2022欧乐堡夜骑路线实测与拍摄攻略',
+    '秋霰理论课堂：影像叙事的三个基本结构',
+    '创作者：林砚舟 / 苏迟 / 程野 / 何见山'
+  ];
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){ sf.classList.remove('on'); return; }
+    var hits = pool.filter(function(t){ return t.toLowerCase().indexOf(q.toLowerCase()) > -1; });
+    sfInner.innerHTML = hits.length
+      ? '关于「<b>' + q.replace(/[<>&]/g,'') + '</b>」找到 ' + hits.length + ' 条相关内容：' + hits.join('；')
+      : '暂未找到与「<b>' + q.replace(/[<>&]/g,'') + '</b>」直接匹配的内容，可尝试「欧乐堡」「2021理论」「创作者」等关键词。';
+    sf.classList.add('on');
+  }
+  searchInput.addEventListener('input', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-like],[data-fav],[data-copy],[data-share],[data-close]');
+    if(!t) return;
+
+    if(t.hasAttribute('data-like')){
+      var n = t.querySelector('.n');
+      var num = n ? parseInt(n.textContent.replace(/,/g,''),10) : 0;
+      if(t.classList.toggle('on')){
+        if(n) n.textContent = (num + 1).toLocaleString('en-US');
+        t.innerHTML = '♥ ' + (n ? '<span class="n">' + n.textContent + '</span>' : '') + ' 已赞';
+      } else {
+        if(n) n.textContent = Math.max(0, num - 1).toLocaleString('en-US');
+        t.innerHTML = '♡ ' + (n ? '<span class="n">' + n.textContent + '</span>' : '') + ' 点赞';
+      }
+      return;
+    }
+
+    if(t.hasAttribute('data-fav')){
+      var on = t.classList.toggle('on');
+      t.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+
+    if(t.hasAttribute('data-copy')){
+      var url = 'https://qiuxian.video/focus';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }).catch(function(){ toast('复制失败，请手动复制'); });
+      } else {
+        toast('链接已生成，可手动复制');
+      }
+      return;
+    }
+
+    if(t.hasAttribute('data-share')){
+      document.getElementById('shareMask').classList.add('on');
+      return;
+    }
+
+    if(t.hasAttribute('data-close')){
+      var id = t.getAttribute('data-close');
+      document.getElementById(id).classList.remove('on');
+    }
+  });
+
+  /* 弹窗关闭：点击遮罩 */
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('on'); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.on').forEach(function(m){ m.classList.remove('on'); });
+    }
+  });
+
+  /* 投稿 */
+  var submitMask = document.getElementById('submitMask');
+  document.getElementById('openSubmit').addEventListener('click', function(){ submitMask.classList.add('on'); });
+  document.getElementById('openSubmitHero').addEventListener('click', function(){ submitMask.classList.add('on'); });
+  document.getElementById('submitOk').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var link = document.getElementById('subLink').value.trim();
+    if(!name || !link){ toast('请填写昵称与作品链接'); return; }
+    submitMask.classList.remove('on');
+    toast('投稿已提交，感谢你的原创作品');
+    document.getElementById('subName').value = '';
+    document.getElementById('subLink').value = '';
+    document.getElementById('subDesc').value = '';
+  });
+
+  /* 分享按钮 */
+  document.getElementById('openShare').addEventListener('click', function(){
+    document.getElementById('shareMask').classList.add('on');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('on'); } else { toTop.classList.remove('on'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+                                                                                                                                        </html>
